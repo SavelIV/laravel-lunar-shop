@@ -7,10 +7,10 @@
         name="viewport"
         content="width=device-width, initial-scale=1"
     >
-    <title>Demo Storefront</title>
+    <title>Laravel-Lunar Shop</title>
     <meta
         name="description"
-        content="Example of an ecommerce storefront built with Lunar."
+        content="Example of an ecommerce shopping cart built with Lunar."
     >
     <link
         href="{{ asset('css/app.css') }}"
@@ -25,15 +25,15 @@
 </head>
 
 <body class="antialiased text-gray-900">
-    @livewire('components.navigation')
+@livewire('components.navigation')
 
-    <main>
-        {{ $slot }}
-    </main>
+<main>
+    {{ $slot }}
+</main>
 
-    <x-footer />
+<x-footer/>
 
-    @livewireScripts
+@livewireScripts
 </body>
 
 </html>

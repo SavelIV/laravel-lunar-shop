@@ -12,7 +12,7 @@
 
             <nav class="hidden lg:gap-4 lg:flex lg:ml-8">
                 @foreach ($this->collections as $collection)
-                    <a class="text-sm font-medium transition hover:opacity-75"
+                    <a class="text-lg font-medium transition hover:opacity-75"
                        href="{{ route('collection.view', $collection->defaultUrl->slug) }}"
                        wire:navigate
                     >
@@ -23,7 +23,7 @@
         </div>
 
         <div class="flex items-center justify-between flex-1 ml-4 lg:justify-end">
-            <x-header.search class="max-w-sm mr-4" />
+{{--            <x-header.search class="max-w-sm mr-4" />--}}
 
             <div class="flex items-center -mr-4 sm:-mr-6 lg:mr-0">
                 @livewire('components.cart')

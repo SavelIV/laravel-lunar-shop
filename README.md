@@ -1,34 +1,47 @@
-<p align="center"><a href="https://lunarphp.com/" target="_blank"><img src="https://raw.githubusercontent.com/lunarphp/art/main/lunar-logo.svg" width="200" alt="Lunar"></a></p>
+# Laravel-Lunar Shopping Cart
 
-# Starter Kit
+This is an example of e-commerce shopping cart built on Laravel using [Lunar Laravel E-Commerce](https://docs.lunarphp.com).
 
-This repository is provided as a reference to learn how to use Lunar Laravel E-Commerce package. This example is a classic e-commerce store.
+The working project is hosted on [Laravel-Lunar Shop](https://laravel-lunar.saviv.site).
 
-> **Warning**
-> This application is purely an example of how you can implement Lunar headless e-commerce for Laravel. It is not production ready or complete.
+# Requirements
+>PHP >= 8.2
+>
+>MySQL 8.0+ / PostgreSQL 9.4+
+>
+>exif PHP extension (on most systems it will be installed by default)
+>
+>intl PHP extension (on most systems it will be installed by default)
+>
+>bcmath PHP extension (on most systems it will be installed by default)
+>
+>GD PHP extension (used for image manipulation)
 
 # Installation
-
-For full installation instructions please visit [https://docs.lunarphp.com/](https://docs.lunarphp.com/)
-
-## Installation with Docker
-
-> Make sure you have Docker installed on your local machine.
-
-### Environment Demo store
-
-You can execute it via the `docker compose up` command in your favorite terminal. 
-Please note that the speed of building images and initializing containers depends on your local machine and internet connection - it may take some time. 
+```bash
+cp .env.example .env
+```
+>create database "demostore" and fill .env file with your database credentials
+```bash
+php artisan lunar:install
+```
+> run asked migrations
+>
+> input asked lunar admin credentials
 
 ```bash
-cp .env.docker.example .env
-docker-compose up
+php artisan db:seed
+```
+```bash
+php artisan storage:link
+```
+```bash
+php artisan serve
 ```
 
-The demo store will be available to `http://localhost` in your browser.
+The project will be available to `http://127.0.0.1:8000` in your browser.
 
-####  Log into Lunar panel
+####  Log into Lunar panel:
 
-Once the project is prepared, the Lunar panel will start and available to `http://localhost/lunar`. 
+Once the project is prepared, the Lunar panel will start and available to `http://127.0.0.1:8000/lunar`. 
 
-Default admin user is username `admin@lunarphp.io` and password `password`

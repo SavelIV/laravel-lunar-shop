@@ -9,9 +9,11 @@
 /storage/*.key
 /vendor
 .env
-.env.*
+.env.docker.example
+.env.lando.example
 .github
 .phpunit.result.cache
+demostore.sql
 docker-compose.override.yml
 docker-compose.yml
 Homestead.json
